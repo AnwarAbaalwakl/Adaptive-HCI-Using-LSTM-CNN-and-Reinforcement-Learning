@@ -92,9 +92,9 @@ Human–Computer Interaction (HCI), Adaptive Interfaces, Artificial Intelligence
 
 **Research Area:** Artificial Intelligence | Deep Learning | Adaptive Human–Computer Interaction
 
-**Researcher:** Anwar Abalwakl
+**Researcher:** Anwar Abaalwakl
 
-**Repository:** Adaptive-HCI-Using-LSTM-CNN-and-Reinforcement-Learning
+**Repository:** Adaptive-HCI-Using-BiLSTM-CNN-and-Reinforcement-Learning
 
 **Implementation:** Python | Jupyter Notebook
 
